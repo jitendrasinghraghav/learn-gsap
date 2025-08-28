@@ -79,3 +79,5 @@ gsap.from("#page2 .box",{
     },
     
 });
+
+console.log("Hello test")
